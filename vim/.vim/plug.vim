@@ -7,13 +7,13 @@ endif
 
 call plug#begin('~/.vim/plugged')
 
-Plug '/usr/bin/fzf'
 Plug 'airblade/vim-gitgutter'
 Plug 'altercation/vim-colors-solarized'
 Plug 'dhruvasagar/vim-table-mode'
+Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+Plug 'junegunn/fzf.vim'
 Plug 'junegunn/vim-easy-align'
 Plug 'junegunn/vim-emoji'
-Plug 'junegunn/fzf.vim'
 Plug 'pearofducks/ansible-vim'
 Plug 'QuantEcon/myst-markdown.nvim'
 Plug 'rust-lang/rust.vim'
