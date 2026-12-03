@@ -124,6 +124,12 @@ nnoremap [t :tabprev<CR>
 nnoremap ]T :tablast<CR>
 nnoremap [T :tabfirst<CR>
 
+" git gutter
+let g:gitgutter_sign_added = '🟩'
+let g:gitgutter_sign_modified = '🟦'
+let g:gitgutter_sign_removed ='🟥'
+let g:gitgutter_sign_modified_removed = '💥'
+
 """"""""""""""""""""""""""""""""""""""""""""""""""
 " Indenting Settings
 """"""""""""""""""""""""""""""""""""""""""""""""""
