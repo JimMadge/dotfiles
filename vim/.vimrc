@@ -50,6 +50,19 @@ syntax enable "syntax highlighting
 """"""""""""""""""""""""""""""""""""""""""""""""""
 " Plugin configuration
 """"""""""""""""""""""""""""""""""""""""""""""""""
+" Ale
+let g:ale_floating_preview=1
+let g:ale_floating_window_border=['│', '─', '╭', '╮', '╯', '╰', '│', '─']
+let g:ale_hover_to_floating_preview=1
+let g:ale_open_list=1
+" let g:ale_sign_error='⛔'
+" let g:ale_sign_info=ℹ️
+" let g:ale_sign_warning=⚠️
+let g:ale_sign_error='⛔'
+let g:ale_sign_info= '❓'
+let g:ale_sign_warning='❗'
+let g:ale_virtualtext_cursor = 'current'
+
 " Solarized
 set background=dark
 "let g:solarized_termcolors=256
